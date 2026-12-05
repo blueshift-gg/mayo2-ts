@@ -1,0 +1,15 @@
+@blueshift-gg/mayo2
+Copyright (c) 2026 Blueshift Labs Limited
+
+@blueshift-gg/mayo2 is licensed under the MIT License (see LICENSE). It
+generates keys, signs and verifies MAYO-2. It is derived from MAYO-C,
+the MAYO reference implementation (https://github.com/PQCMayo/MAYO-C,
+commit eb67d6a), which is licensed under the Apache License, Version 2.0
+(see LICENSE-APACHE) and carries this notice:
+
+    Copyright 2023-2025 the MAYO team. All rights reserved.
+
+The MAYO-C code was not copied but rewritten: keygen, sign and verify
+are a line-by-line TypeScript port of MAYO-C. The test vectors in
+test/fixtures/mayo2_kat.rsp (PQCsignKAT_24_MAYO_2.rsp) and
+test/fixtures/mayo2_soak.bin were produced by MAYO-C.

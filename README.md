@@ -1,6 +1,6 @@
 # @blueshift-gg/mayo2
 
-[![CI](https://github.com/blueshift-gg/ts-mayo2/actions/workflows/ci.yml/badge.svg)](https://github.com/blueshift-gg/ts-mayo2/actions/workflows/ci.yml)
+[![CI](https://github.com/blueshift-gg/mayo2-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/blueshift-gg/mayo2-ts/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@blueshift-gg/mayo2.svg)](https://www.npmjs.com/package/@blueshift-gg/mayo2)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -163,4 +163,4 @@ against your own threat model before deploying.
 ## License
 
 [MIT](LICENSE). Ported from the MAYO-C reference
-([`PQCMayo/MAYO-C`](https://github.com/PQCMayo/MAYO-C), Apache-2.0).
+([`PQCMayo/MAYO-C`](https://github.com/PQCMayo/MAYO-C), Apache-2.0): see [NOTICE](NOTICE) and [LICENSE-APACHE](LICENSE-APACHE).
