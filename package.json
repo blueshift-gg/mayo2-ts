@@ -1,0 +1,54 @@
+{
+  "name": "@blueshift-gg/mayo2",
+  "version": "0.0.0",
+  "description": "MAYO-2 post-quantum signatures (keygen, sign, verify) — a faithful, NIST-KAT-validated TypeScript port of the official MAYO-C Round 3 reference.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "module": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "files": [
+    "lib",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "bun run build",
+    "prepublishOnly": "bun run lint && bun run test"
+  },
+  "dependencies": {
+    "@noble/ciphers": "~2.2.0",
+    "@noble/hashes": "~2.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^6.0.3",
+    "vitest": "^4.0.0"
+  },
+  "keywords": [
+    "mayo",
+    "post-quantum",
+    "signature",
+    "multivariate",
+    "oil-and-vinegar"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "github:blueshift-gg/ts-mayo2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
